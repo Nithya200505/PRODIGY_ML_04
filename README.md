@@ -97,7 +97,7 @@ The model achieved very high validation accuracy during training.
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/PRODIGY_ML_04.git
+git clone https://github.com/Nithya200505/PRODIGY_ML_04.git
 ```
 
 ---

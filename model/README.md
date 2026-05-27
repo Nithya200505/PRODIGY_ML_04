@@ -1,0 +1,1 @@
+Trained model file (gesture_model.keras) is not uploaded due to file size limitations.
